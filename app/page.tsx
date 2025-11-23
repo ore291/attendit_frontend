@@ -21,7 +21,7 @@ export default function Home() {
             </div>
             <div className="flex gap-4">
               <a
-                href="mailto:oreoluwapadonu@gmail.com"
+                href="mailto:dunupatrickchibuike@gmail.com"
                 className="bg-linear-to-r from-blue-600 to-indigo-600 text-white px-6 py-2 rounded-lg hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 font-medium shadow-md hover:shadow-lg transform hover:scale-105"
               >
                 Get Started
@@ -49,7 +49,7 @@ export default function Home() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 mb-12">
                 <a
-                  href="mailto:oreoluwapadonu@gmail.com"
+                  href="mailto:dunupatrickchibuike@gmail.com"
                   className="bg-linear-to-r from-blue-600 to-indigo-600 text-white px-8 py-4 rounded-xl hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 font-semibold text-lg shadow-lg hover:shadow-xl transform hover:scale-105 flex items-center justify-center gap-2"
                 >
                   Get Started Free <ArrowRight className="w-5 h-5" />
@@ -174,7 +174,7 @@ export default function Home() {
           </div>
           <div className="text-center">
             <a
-              href="mailto:oreoluwapadonu@gmail.com"
+              href="mailto:dunupatrickchibuike@gmail.com"
               className="bg-linear-to-r from-blue-600 to-indigo-600 text-white px-8 py-4 rounded-xl hover:from-blue-700 hover:to-indigo-700 transition-all duration-300 font-semibold text-lg shadow-lg hover:shadow-xl transform hover:scale-105 inline-flex items-center gap-2"
             >
               Start Your Free Trial <ArrowRight className="w-5 h-5" />
@@ -243,7 +243,7 @@ export default function Home() {
             Join 10+ teams saving time and reducing errors. Start your free trial today no commitment required.
           </p>
           <a
-            href="mailto:oreoluwapadonu@gmail.com"
+            href="mailto:dunupatrickchibuike@gmail.com"
             className="bg-white text-blue-600 px-10 py-4 rounded-xl hover:bg-gray-100 transition-all duration-300 font-bold text-lg shadow-2xl hover:shadow-3xl transform hover:scale-105 inline-flex items-center gap-2"
           >
             Get Started Now <ArrowRight className="w-5 h-5" />
